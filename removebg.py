@@ -1,6 +1,6 @@
 """
 Background Removal App using Gradio and rembg with BiRefNet model.
-Run: python app.py  OR  removebg (after pip install)
+Run: python removebg.py  OR  removebg (after pip install)
 """
 
 import gradio as gr

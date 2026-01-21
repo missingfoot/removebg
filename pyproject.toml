@@ -14,4 +14,4 @@ dependencies = [
 ]
 
 [project.scripts]
-removebg = "app:main"
+removebg = "removebg:main"
